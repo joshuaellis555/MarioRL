@@ -1,0 +1,24 @@
+# Training artifacts and recordings
+checkpoints/
+outputs/
+EditedVideo/
+*.chkpt
+*.pt
+*.pth
+*.mp4
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local clutter, scratch work and old copies
+.vscode/
+asdf/
+_old_files/
+_scratch.ipynb
+*.rar
+*.log
+* copy*.png
+* - Copy*.csv
+qwer.png
